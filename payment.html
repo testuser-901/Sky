@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment — Neura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <section class="auth-container">
+      <div class="auth-card payment-card">
+        <a class="brand" href="index.html">Neura<span>AI</span></a>
+        <h2>Complete your purchase</h2>
+        <p id="courseDetails" class="helper"></p>
+        <div class="card" style="margin: 0;">
+          <h3 id="courseTitle">Course</h3>
+          <p id="coursePrice">Price</p>
+          <p class="helper" style="margin-top: 12px;">
+            Razorpay integration will be added later.
+          </p>
+        </div>
+        <p id="paymentError" class="error"></p>
+        <button id="payButton" class="btn">Complete Payment</button>
+        <a class="helper" href="dashboard.html">Back to dashboard</a>
+      </div>
+    </section>
+
+    <script type="module" src="js/payment.js"></script>
+  </body>
+</html>
