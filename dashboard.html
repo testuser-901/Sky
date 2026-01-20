@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard — Neura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container navbar">
+        <a class="brand" href="index.html">Neura<span>AI</span></a>
+        <button id="logoutBtn" class="btn secondary">Logout</button>
+      </div>
+    </header>
+
+    <main class="dashboard container">
+      <div class="dashboard-header">
+        <div>
+          <span class="badge">AI-Powered Dashboard</span>
+          <h1 id="userGreeting" style="margin-top: 12px; font-size: 2rem;">
+            Welcome back
+          </h1>
+          <p class="helper" id="userEmail"></p>
+        </div>
+        <div class="hero-card" style="padding: 20px 24px;">
+          <strong>Your Learning Status</strong>
+          <p class="helper" style="margin-top: 8px;">
+            Track course unlocks and continue your mastery path.
+          </p>
+        </div>
+      </div>
+
+      <section class="grid">
+        <article class="card">
+          <h3>Course 1 — AI Foundations</h3>
+          <p>Start with the essentials of AI-driven study systems.</p>
+          <div class="course-meta">
+            <span class="tag">₹1000</span>
+            <span class="tag locked" data-status="course1">Locked</span>
+          </div>
+          <div style="margin-top: 18px;">
+            <button class="btn" data-course="course1" data-price="1000">
+              Buy Course 1
+            </button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Course 2 — Smart Testing</h3>
+          <p>Master adaptive testing strategies and analytics.</p>
+          <div class="course-meta">
+            <span class="tag">₹1500</span>
+            <span class="tag locked" data-status="course2">Locked</span>
+          </div>
+          <div style="margin-top: 18px;">
+            <button class="btn" data-course="course2" data-price="1500">
+              Buy Course 2
+            </button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Course 3 — Deep Focus Systems</h3>
+          <p>Build advanced routines for deep work and retention.</p>
+          <div class="course-meta">
+            <span class="tag">₹2000</span>
+            <span class="tag locked" data-status="course3">Locked</span>
+          </div>
+          <div style="margin-top: 18px;">
+            <button class="btn" data-course="course3" data-price="2000">
+              Buy Course 3
+            </button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script type="module" src="js/dashboard.js"></script>
+  </body>
+</html>
